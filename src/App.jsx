@@ -27,17 +27,25 @@ import StoryCard from './components/StoryCard'
 import { RoyalMusicCard, FloatingRoyalVinyl } from './components/RoyalPlayer'
 
 const fadeUp = {
-  hidden: { opacity: 0, y: 20 },
+  hidden: { opacity: 0, y: 18 },
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.68, ease: [0.22, 1, 0.36, 1] },
   },
 }
 
 function DressIcon() {
   return (
-    <svg className="mx-auto h-9 w-9 text-royal" viewBox="0 0 36 36" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+    <svg
+      className="mx-auto h-7 w-7 text-royal"
+      viewBox="0 0 36 36"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
       <path d="M13 6l2.5 4h5L23 6" />
       <path d="M14 10l-1.5 6.5h11L22 10" />
       <path d="M12.5 16.5L7.5 30h21l-5-13.5" />
@@ -46,40 +54,17 @@ function DressIcon() {
   )
 }
 
-function GoldenWaltzSilhouette() {
-  return (
-    <div className="mt-5 flex flex-col items-center" aria-hidden="true">
-      <svg className="h-24 w-24 drop-shadow-[0_4px_10px_rgba(184,134,37,0.35)]" viewBox="0 0 120 120" fill="none">
-        <defs>
-          <linearGradient id="goldWaltzGrad" x1="15%" y1="0%" x2="85%" y2="100%">
-            <stop offset="0%" stopColor="#9C711C" />
-            <stop offset="45%" stopColor="#D9AC4B" />
-            <stop offset="70%" stopColor="#F2D785" />
-            <stop offset="100%" stopColor="#8C671E" />
-          </linearGradient>
-        </defs>
-        {/* Noble partner silhouette (right) */}
-        <path
-          d="M66 20c3.6 0 6.5 2.9 6.5 6.5 0 2.5-1.4 4.7-3.5 5.8 3.2 1.8 6.4 5.2 7.5 10.5l3.2 16.5c.4 2.1-.6 4.2-2.4 5.2l-3.6 2 3.8 25.5c.3 2-1.2 3.8-3.2 3.8h-4.5c-1.5 0-2.8-1-3.1-2.5l-4.2-19.3-3.5 19.3c-.3 1.5-1.6 2.5-3.1 2.5h-4.2c-2 0-3.5-1.8-3.2-3.8l4.1-27.5-4.3-8.5c-1.3-2.6-.7-5.8 1.4-7.7l7.1-6.5c1.5-1.4 2.8-3.1 3.5-5-1.2-1.2-2-2.8-2-4.6 0-3.6 2.9-6.5 6.5-6.5z"
-          fill="url(#goldWaltzGrad)"
-        />
-        {/* Princess in flowing golden ballgown (left) */}
-        <path
-          d="M49 27c3.3 0 6 2.7 6 6 0 2.1-1.1 4-2.7 5.1 2.4 1.5 4.9 3.6 7.5 5.4 1.8 1.2 2.4 3.5 1.4 5.4l-2.8 5.2c7.5 7.2 13.8 18.8 15.6 33.4.3 2.5-1.5 4.8-4 5.1-13.2 1.6-26.6 1.6-40.2 0-2.7-.3-4.5-2.9-3.9-5.5 3.6-15.4 10.2-26.7 16.9-33.5l-2.4-7.1c-.9-2.7.1-5.6 2.4-7.2l1.6-1.1c-1.3-1.1-2.1-2.8-2.1-4.6 0-3.3 2.7-6 6-6z"
-          fill="url(#goldWaltzGrad)"
-        />
-        {/* Delicate floating sparkle stars */}
-        <circle cx="28" cy="40" r="1.8" fill="#D9AC4B" opacity="0.85" />
-        <circle cx="91" cy="34" r="2.1" fill="#D9AC4B" opacity="0.85" />
-        <circle cx="86" cy="54" r="1.4" fill="#B88625" opacity="0.75" />
-      </svg>
-    </div>
-  )
-}
-
 function SuitIcon() {
   return (
-    <svg className="mx-auto h-9 w-9 text-royal" viewBox="0 0 36 36" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+    <svg
+      className="mx-auto h-7 w-7 text-royal"
+      viewBox="0 0 36 36"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
       <path d="M12 7l6 8 6-8" />
       <path d="M12 7L7 10.5V29h22V10.5L24 7" />
       <path d="M18 15v14" />
@@ -314,12 +299,12 @@ export default function App() {
               className="h-full w-full object-cover"
             />
 
-            {/* Clean airy typography floating directly over the luminous sunlit sky (zero boxy card, safe inside curtains!) */}
+            {/* Clean airy typography floating directly on the sunlit sky (zero boxy card!) */}
             <motion.div
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-              className="absolute inset-x-[17%] top-[32%] flex flex-col items-center text-center"
+              className="absolute inset-x-[17%] top-[31%] flex flex-col items-center text-center"
             >
               <span className="sky-text-glow font-display text-[clamp(9.5px,2.7vw,12px)] font-bold uppercase tracking-[0.26em] text-royal-deep">
                 {XV_CONFIG.celebrant.eventTitle}
@@ -358,11 +343,11 @@ export default function App() {
           </div>
         </header>
 
-        {/* ================= LÁMINA 2: CUENTA REGRESIVA + CALENDARIO ENERO 2027 + 4 ACCESOS + MÚSICA ================= */}
-        <StoryCard id="cuenta-regresiva">
+        {/* ================= LÁMINA 2: CUENTA REGRESIVA + CALENDARIO + 4 ACCESOS + MÚSICA (SIN HOJA ENCIMA!) ================= */}
+        <StoryCard id="cuenta-regresiva" tall>
           {urlParams.name && (
-            <div className="mb-3 rounded-full border border-gold/60 bg-gold-pale/75 px-4 py-1">
-              <p className="font-sans text-[10px] font-bold uppercase tracking-[0.14em] text-royal-deep">
+            <div className="mb-2 rounded-full border border-gold/60 bg-gold-pale/75 px-3.5 py-0.5">
+              <p className="font-sans text-[9.5px] font-bold uppercase tracking-[0.14em] text-royal-deep">
                 Pase para {urlParams.name}
                 {urlParams.passes ? ` · ${urlParams.passes}` : ''}
               </p>
@@ -370,17 +355,17 @@ export default function App() {
           )}
 
           {countdown.isFinished ? (
-            <p className="font-serif text-xl font-bold italic text-royal-deep">
+            <p className="font-serif text-lg font-bold italic text-royal-deep">
               {XV_CONFIG.celebrant.greeting}
             </p>
           ) : (
             <>
-              <p className="font-display text-[10px] font-bold uppercase tracking-[0.26em] text-royal">
+              <p className="font-display text-[9.5px] font-bold uppercase tracking-[0.24em] text-royal">
                 Falta Muy Poco
               </p>
-              <h2 className="mt-0.5 font-script text-4xl text-gold-dark">Cuenta Regresiva</h2>
+              <h2 className="font-script text-3xl text-gold-dark sm:text-4xl">Cuenta Regresiva</h2>
 
-              <div className="mt-4 grid w-full grid-cols-4 gap-2">
+              <div className="mt-2.5 grid w-full grid-cols-4 gap-1.5">
                 {[
                   { label: 'Días', val: countdown.days },
                   { label: 'Hrs', val: countdown.hours },
@@ -389,12 +374,12 @@ export default function App() {
                 ].map((c) => (
                   <div
                     key={c.label}
-                    className="rounded-xl border border-gold/65 bg-gradient-to-b from-royal to-royal-deep px-1 py-2.5 text-parchment shadow-md"
+                    className="rounded-xl border border-gold/65 bg-gradient-to-b from-royal to-royal-deep px-1 py-2 text-parchment shadow-sm"
                   >
-                    <span className="block font-display text-xl font-bold leading-none text-gold-light">
+                    <span className="block font-display text-base font-bold leading-none text-gold-light sm:text-lg">
                       {String(c.val).padStart(2, '0')}
                     </span>
-                    <span className="mt-1 block font-sans text-[8.5px] font-semibold uppercase tracking-[0.14em] text-gold-pale/85">
+                    <span className="mt-0.5 block font-sans text-[7.5px] font-semibold uppercase tracking-[0.12em] text-gold-pale/85">
                       {c.label}
                     </span>
                   </div>
@@ -403,51 +388,51 @@ export default function App() {
             </>
           )}
 
-          {/* Calendario Real Enero 2027 justo debajo de la cuenta regresiva */}
+          {/* Calendario Real Enero 2027 debajo de la cuenta regresiva */}
           <RoyalCalendar />
 
-          <div className="mt-4 grid w-full grid-cols-2 gap-2.5">
+          <div className="mt-3 grid w-full grid-cols-2 gap-1.5">
             <a
               href={XV_CONFIG.date.googleCalendarUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center justify-center gap-1.5 rounded-full bg-royal px-3 py-2.5 font-display text-[9.5px] font-semibold uppercase tracking-[0.12em] text-gold-pale shadow transition hover:bg-royal-deep"
+              className="inline-flex items-center justify-center gap-1 rounded-full bg-royal px-2.5 py-2 font-display text-[8.5px] font-semibold uppercase tracking-[0.1em] text-gold-pale shadow transition hover:bg-royal-deep"
             >
-              <CalendarPlus className="h-3.5 w-3.5 shrink-0 text-gold-light" />
+              <CalendarPlus className="h-3 w-3 shrink-0 text-gold-light" />
               <span>Google Cal</span>
             </a>
             <button
               type="button"
               onClick={downloadIcs}
-              className="inline-flex items-center justify-center gap-1.5 rounded-full border border-gold/75 bg-white/85 px-3 py-2.5 font-sans text-[9.5px] font-bold uppercase tracking-[0.1em] text-royal-deep transition hover:bg-gold-pale"
+              className="inline-flex items-center justify-center gap-1 rounded-full border border-gold/75 bg-white/80 px-2.5 py-2 font-sans text-[8.5px] font-bold uppercase tracking-[0.08em] text-royal-deep transition hover:bg-gold-pale"
             >
-              <Download className="h-3.5 w-3.5 shrink-0 text-gold-dark" />
+              <Download className="h-3 w-3 shrink-0 text-gold-dark" />
               <span>iPhone (.ics)</span>
             </button>
           </div>
 
-          {/* 4 Royal Blue Circular Buttons right under Hero (ONLY here, never sticky!) */}
+          {/* 4 Royal Blue Circular Buttons ONLY below Hero */}
           <nav
             aria-label="Accesos rápidos"
-            className="mt-6 grid w-full grid-cols-4 gap-2 border-t border-gold/40 pt-5"
+            className="mt-4 grid w-full grid-cols-4 gap-1.5 border-t border-gold/40 pt-3.5"
           >
             {[
-              { href: '#recepcion', label: 'Ubicación en Maps', icon: MapPin },
-              { href: '#asistencia', label: 'Confirmar asistencia', icon: UserCheck },
-              { href: '#regalos', label: 'Mesa de regalos', icon: Gift },
-              { href: '#vestimenta', label: 'Código de vestimenta', icon: Shirt },
+              { href: '#recepcion', label: 'Ubicación', icon: MapPin },
+              { href: '#asistencia', label: 'Asistencia', icon: UserCheck },
+              { href: '#regalos', label: 'Regalos', icon: Gift },
+              { href: '#vestimenta', label: 'Vestimenta', icon: Shirt },
             ].map((btn) => {
               const Icon = btn.icon
               return (
                 <a
                   key={btn.href}
                   href={btn.href}
-                  className="group flex flex-col items-center gap-1.5 text-center"
+                  className="group flex flex-col items-center gap-1 text-center"
                 >
-                  <span className="flex h-12 w-12 items-center justify-center rounded-full border-2 border-gold bg-gradient-to-b from-royal-light to-royal text-gold-pale shadow-md transition group-hover:scale-105 group-active:scale-95">
-                    <Icon className="h-5 w-5" />
+                  <span className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-gold bg-gradient-to-b from-royal-light to-royal text-gold-pale shadow-md transition group-hover:scale-105 group-active:scale-95">
+                    <Icon className="h-4 w-4" />
                   </span>
-                  <span className="font-sans text-[9.5px] font-bold leading-tight text-royal-deep">
+                  <span className="font-sans text-[8.5px] font-bold leading-tight text-royal-deep">
                     {btn.label}
                   </span>
                 </a>
@@ -465,9 +450,44 @@ export default function App() {
           />
         </StoryCard>
 
-        {/* ================= LÁMINA 3: CASTILLO — ÉRASE UNA VEZ UNA PRINCESA ================= */}
+        {/* ================= LÁMINA 3: EL VALS ENCANTADO (SUBIDO ARRIBA COMO PEDISTE!) ================= */}
         <section
-          className="relative w-full overflow-hidden border-t border-gold/30 bg-parchment"
+          id="vals-final"
+          className="relative border-y border-gold/35 bg-gradient-to-b from-royal-deep via-[#0A1836] to-royal-deep px-5 py-9 text-center text-parchment"
+        >
+          <motion.div
+            variants={fadeUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+          >
+            <Sparkles className="mx-auto h-5 w-5 text-gold-light" />
+            <p className="mt-1.5 font-display text-[10px] font-bold uppercase tracking-[0.26em] text-gold-light">
+              Un Cuento Hecho Realidad
+            </p>
+            <h2 className="mt-0.5 font-script text-4xl text-gold-pale">El Vals Encantado</h2>
+
+            <div className="mx-auto mt-4 overflow-hidden rounded-2xl border-2 border-gold/75 bg-[#060F24] p-1 shadow-[0_14px_40px_rgba(0,0,0,0.65)] ring-1 ring-gold-light/35">
+              <video
+                src={XV_CONFIG.media.danceFullVideo}
+                autoPlay
+                loop
+                muted
+                playsInline
+                preload="metadata"
+                className="w-full rounded-xl object-cover"
+              />
+            </div>
+
+            <p className="mx-auto mt-3.5 max-w-[300px] font-serif text-xs italic leading-relaxed text-gold-pale/85">
+              “La magia existe cuando compartimos los sueños con quienes más queremos.”
+            </p>
+          </motion.div>
+        </section>
+
+        {/* ================= LÁMINA 4: CASTILLO — ÉRASE UNA VEZ UNA PRINCESA (SIN HOJA TAPANDO EL CASTILLO!) ================= */}
+        <section
+          className="relative w-full overflow-hidden bg-parchment"
           style={{ aspectRatio: '9 / 16' }}
         >
           <img
@@ -481,35 +501,35 @@ export default function App() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            className="relative z-10 flex h-full flex-col items-center justify-center px-8 pb-24 pt-10 text-center"
+            className="relative z-10 flex h-full flex-col items-center justify-center px-10 pb-24 pt-10 text-center"
           >
-            <div className="w-full max-w-[300px] rounded-3xl bg-parchment/80 px-5 py-6 backdrop-blur-[3px] shadow-sm">
-              <Crown className="mx-auto h-6 w-6 text-gold-dark" />
-              <p className="mt-2 font-serif text-base italic text-royal-deep">Érase una vez</p>
-              <p className="font-script text-[clamp(2.3rem,10vw,3rem)] leading-tight text-gold-dark">
-                una princesa
-              </p>
-              <p className="mt-1 font-serif text-sm font-medium italic text-royal">
-                Destinada a cumplir un sueño
-              </p>
-              <div className="mx-auto my-3 h-[1px] w-16 bg-gold/65" />
-              <p className="font-serif text-base text-royal-deep">Los</p>
-              <p className="font-script text-[clamp(2.3rem,10vw,3rem)] leading-none text-gold-dark">
-                sueños
-              </p>
-              <p className="mt-1.5 font-serif text-sm font-medium leading-snug text-royal-deep">
-                se cumplen y hoy uno de los míos se hace
-              </p>
-              <p className="font-script text-[clamp(2.3rem,10vw,3rem)] leading-tight text-gold-dark">
-                realidad.
-              </p>
-            </div>
+            <Crown className="mx-auto h-6 w-6 text-gold-dark drop-shadow" />
+            <p className="sky-text-glow mt-2 font-serif text-base italic text-royal-deep">
+              Érase una vez
+            </p>
+            <p className="sky-text-glow font-script text-[clamp(2.4rem,10vw,3.1rem)] leading-tight text-gold-dark">
+              una princesa
+            </p>
+            <p className="sky-text-glow mt-1 font-serif text-sm font-semibold italic text-royal">
+              Destinada a cumplir un sueño
+            </p>
+            <div className="mx-auto my-3 h-[1px] w-16 bg-gold/70" />
+            <p className="sky-text-glow font-serif text-base text-royal-deep">Los</p>
+            <p className="sky-text-glow font-script text-[clamp(2.4rem,10vw,3.1rem)] leading-none text-gold-dark">
+              sueños
+            </p>
+            <p className="sky-text-glow mt-1.5 max-w-[230px] font-serif text-sm font-semibold leading-snug text-royal-deep">
+              se cumplen y hoy uno de los míos se hace
+            </p>
+            <p className="sky-text-glow font-script text-[clamp(2.4rem,10vw,3.1rem)] leading-tight text-gold-dark">
+              realidad.
+            </p>
           </motion.div>
         </section>
 
-        {/* ================= LÁMINA 4: SALÓN DEL TÉ — INVITACIÓN FORMAL ================= */}
+        {/* ================= LÁMINA 5: SALÓN DEL TÉ — INVITACIÓN FORMAL ================= */}
         <section
-          className="relative w-full overflow-hidden border-t border-gold/30 bg-royal-deep"
+          className="relative w-full overflow-hidden bg-royal-deep"
           style={{ aspectRatio: '9 / 16' }}
         >
           <img
@@ -551,90 +571,90 @@ export default function App() {
           </motion.div>
         </section>
 
-        {/* ================= LÁMINA 5: AGRADECIMIENTO & MIS PADRES ================= */}
+        {/* ================= LÁMINA 6: AGRADECIMIENTO & MIS PADRES ================= */}
         <StoryCard id="padres">
-          <h2 className="font-script text-5xl leading-none text-gold-dark">Gracias</h2>
-          <p className="mt-4 max-w-[300px] font-serif text-[15px] leading-relaxed text-royal-deep">
+          <h2 className="font-script text-[clamp(2.2rem,9vw,2.9rem)] leading-none text-gold-dark">
+            Gracias
+          </h2>
+          <p className="mt-2 font-serif text-[clamp(11.5px,3.2vw,13.5px)] leading-snug text-royal-deep">
             Hoy quiero agradecer a Dios y a la vida por permitirme llegar a este día tan especial y
             rodearme de tanto amor.
           </p>
 
-          <div className="my-5 h-[1px] w-20 bg-gold/60" />
+          <div className="my-2.5 h-[1px] w-14 bg-gold/60" />
 
-          <p className="font-display text-[11px] font-bold uppercase tracking-[0.26em] text-gold-dark">
+          <p className="font-display text-[9.5px] font-bold uppercase tracking-[0.24em] text-gold-dark">
             Mis Padres
           </p>
-          <p className="mt-2.5 font-serif text-lg font-bold leading-snug text-royal-deep">
+          <p className="mt-1 font-serif text-[clamp(13px,3.8vw,16px)] font-bold leading-snug text-royal-deep">
             {XV_CONFIG.parents.mother}
           </p>
-          <p className="my-1 font-script text-3xl leading-none text-gold-dark">&amp;</p>
-          <p className="font-serif text-lg font-bold leading-snug text-royal-deep">
+          <p className="font-script text-xl leading-none text-gold-dark">&amp;</p>
+          <p className="font-serif text-[clamp(13px,3.8vw,16px)] font-bold leading-snug text-royal-deep">
             {XV_CONFIG.parents.father}
           </p>
 
-          <p className="mt-5 max-w-[290px] font-serif text-sm italic leading-relaxed text-royal-deep/85">
+          <p className="mt-2 font-serif text-[clamp(10.5px,2.9vw,12.5px)] italic leading-snug text-royal-deep/85">
             Gracias por cuidarme, guiarme y darme todo su cariño en cada etapa de mi vida.
           </p>
-          <p className="mt-4 font-script text-4xl text-royal">{XV_CONFIG.celebrant.shortName}</p>
+          <p className="mt-1.5 font-script text-[clamp(1.6rem,6.5vw,2.1rem)] text-royal">
+            {XV_CONFIG.celebrant.shortName}
+          </p>
         </StoryCard>
 
-        {/* ================= LÁMINA 6: MIS PADRINOS ================= */}
+        {/* ================= LÁMINA 7: MIS PADRINOS ================= */}
         <StoryCard id="padrinos">
           <Heart className="h-5 w-5 fill-crimson/15 text-crimson" />
-          <p className="mt-2.5 font-display text-[10px] font-bold uppercase tracking-[0.26em] text-gold-dark">
+          <p className="mt-1.5 font-display text-[9.5px] font-bold uppercase tracking-[0.24em] text-gold-dark">
             Con Mucho Cariño
           </p>
-          <h2 className="mt-1 font-display text-2xl font-bold uppercase tracking-[0.14em] text-royal-deep">
+          <h2 className="mt-0.5 font-display text-[clamp(1.1rem,5vw,1.45rem)] font-bold uppercase tracking-[0.14em] text-royal-deep">
             Mis Padrinos
           </h2>
-          <div className="my-5 h-[1px] w-20 bg-gold/60" />
-          <div className="space-y-4">
+          <div className="my-3 h-[1px] w-16 bg-gold/60" />
+          <div className="space-y-3">
             {XV_CONFIG.godparents.map((gp) => (
-              <p key={gp} className="font-serif text-xl font-bold leading-snug text-royal-deep">
+              <p
+                key={gp}
+                className="font-serif text-[clamp(15px,4.4vw,19px)] font-bold leading-snug text-royal-deep"
+              >
                 {gp}
               </p>
             ))}
           </div>
-          <p className="mt-5 max-w-[280px] font-serif text-sm italic leading-relaxed text-royal-deep/85">
+          <p className="mt-3.5 font-serif text-[clamp(11px,3vw,13px)] italic leading-snug text-royal-deep/85">
             Gracias por acompañarme y bendecir esta noche mágica.
           </p>
         </StoryCard>
 
-        {/* ================= LÁMINA 7: RECEPCIÓN (MARIAM EVENTOS) ================= */}
+        {/* ================= LÁMINA 8: RECEPCIÓN + SILUETA DORADA ANIMADA REAL ================= */}
         <StoryCard id="recepcion">
-          <MapPin className="h-8 w-8 text-gold-dark" />
-          <p className="mt-2 font-display text-[10px] font-bold uppercase tracking-[0.24em] text-royal">
-            Lugar del Evento
-          </p>
-          <h2 className="mt-0.5 font-display text-2xl font-bold uppercase tracking-[0.14em] text-gold-dark">
+          <h2 className="font-display text-[clamp(1.15rem,5vw,1.5rem)] font-bold uppercase tracking-[0.16em] text-gold-dark">
             Recepción
           </h2>
-
-          <div className="my-4 h-[1px] w-16 bg-gold/55" />
-
-          <p className="font-serif text-2xl font-bold text-royal-deep">{XV_CONFIG.venue.name}</p>
-          <p className="mt-1.5 font-serif text-base font-semibold text-royal-deep/90">
+          <MapPin className="mt-1.5 h-5 w-5 text-gold-dark" />
+          <p className="mt-1 font-serif text-[clamp(1.25rem,5.4vw,1.6rem)] font-bold leading-tight text-royal-deep">
+            {XV_CONFIG.venue.name}
+          </p>
+          <p className="mt-0.5 font-serif text-[clamp(11.5px,3.2vw,13.5px)] font-semibold leading-tight text-royal-deep/90">
             {XV_CONFIG.venue.address}
           </p>
-          <p className="mt-0.5 font-serif text-sm italic text-royal-deep/80">
+          <p className="font-serif text-[clamp(10.5px,2.9vw,12px)] italic text-royal-deep/80">
             {XV_CONFIG.venue.sector}
           </p>
+          <p className="mt-1 font-display text-[9px] font-bold uppercase tracking-[0.14em] text-gold-dark">
+            {XV_CONFIG.date.dayLabel} · {XV_CONFIG.date.time}
+          </p>
 
-          <div className="mt-4 rounded-full border border-gold/55 bg-gold-pale/75 px-4 py-1.5">
-            <p className="font-display text-[11px] font-bold uppercase tracking-[0.14em] text-royal-deep">
-              {XV_CONFIG.date.dayLabel} · {XV_CONFIG.date.time}
-            </p>
-          </div>
-
-          <div className="mt-6 flex w-full flex-col gap-2.5">
+          <div className="mt-2.5 flex w-full flex-col gap-1.5">
             <a
               href={XV_CONFIG.venue.mapsUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-royal px-5 py-3 font-display text-xs font-semibold uppercase tracking-[0.18em] text-gold-pale shadow-md transition hover:bg-royal-deep"
+              className="inline-flex items-center justify-center gap-1.5 rounded-full bg-royal px-4 py-2 font-display text-[10px] font-semibold uppercase tracking-[0.16em] text-gold-pale shadow-md transition hover:bg-royal-deep"
             >
-              <MapPin className="h-4 w-4 text-gold-light" />
-              Ver ubicación en Maps
+              <MapPin className="h-3.5 w-3.5 text-gold-light" />
+              Ver ubicación
             </a>
             <button
               type="button"
@@ -644,84 +664,87 @@ export default function App() {
                   'Dirección'
                 )
               }
-              className="inline-flex items-center justify-center gap-1.5 rounded-full border border-gold/70 bg-white/85 px-4 py-2.5 font-sans text-[11px] font-semibold uppercase tracking-[0.14em] text-royal-deep transition hover:bg-gold-pale"
+              className="inline-flex items-center justify-center gap-1 rounded-full border border-gold/65 bg-white/75 px-3 py-1.5 font-sans text-[9px] font-semibold uppercase tracking-[0.12em] text-royal-deep transition hover:bg-gold-pale"
             >
-              <Copy className="h-3.5 w-3.5 text-gold-dark" />
+              <Copy className="h-3 w-3 text-gold-dark" />
               Copiar dirección
             </button>
           </div>
 
-          <GoldenWaltzSilhouette />
+          {/* Real moving transparent golden dancing silhouette extracted from the sample! */}
+          <img
+            src={XV_CONFIG.media.danceSilhouette}
+            alt="Silueta dorada de La Bella y la Bestia bailando"
+            loading="lazy"
+            className="mt-2 h-24 w-24 object-contain sm:h-28 sm:w-28"
+          />
         </StoryCard>
 
-        {/* ================= LÁMINA 8: CÓDIGO DE VESTIMENTA (CON ÍCONOS + DORADO RESERVADO) ================= */}
+        {/* ================= LÁMINA 9: CÓDIGO DE VESTIMENTA (ÍCONOS + DORADO RESERVADO) ================= */}
         <StoryCard id="vestimenta">
-          <p className="font-display text-[10px] font-bold uppercase tracking-[0.24em] text-royal">
+          <p className="font-display text-[9px] font-bold uppercase tracking-[0.22em] text-royal">
             Código de
           </p>
-          <h2 className="mt-0.5 font-display text-2xl font-bold uppercase tracking-[0.14em] text-gold-dark">
+          <h2 className="font-display text-[clamp(1.1rem,5vw,1.45rem)] font-bold uppercase tracking-[0.14em] text-gold-dark">
             Vestimenta
           </h2>
-          <p className="mt-1 font-script text-4xl text-royal-deep">{XV_CONFIG.dressCode.style}</p>
-          <p className="mt-1 font-serif text-sm italic text-royal-deep/85">
-            Ven con tu mejor elegancia para una noche de cuento.
+          <p className="mt-0.5 font-script text-[clamp(1.9rem,7.5vw,2.45rem)] leading-tight text-royal-deep">
+            {XV_CONFIG.dressCode.style}
           </p>
 
-          <div className="mt-5 grid w-full grid-cols-2 gap-3 text-center">
-            <div className="rounded-2xl border border-gold/60 bg-white/90 px-3 py-4 shadow-sm">
+          <div className="mt-2.5 grid w-full grid-cols-2 gap-2 text-center">
+            <div className="rounded-xl border border-gold/55 bg-white/80 px-2 py-2.5 shadow-sm">
               <DressIcon />
-              <p className="mt-2 font-display text-xs font-bold uppercase tracking-[0.16em] text-royal">
+              <p className="mt-1 font-display text-[9.5px] font-bold uppercase tracking-[0.14em] text-royal">
                 Ellas
               </p>
-              <p className="mt-1 font-serif text-sm leading-snug text-royal-deep">
+              <p className="mt-0.5 font-serif text-[11px] leading-tight text-royal-deep">
                 Vestido cóctel o conjunto elegante
               </p>
             </div>
-            <div className="rounded-2xl border border-gold/60 bg-white/90 px-3 py-4 shadow-sm">
+            <div className="rounded-xl border border-gold/55 bg-white/80 px-2 py-2.5 shadow-sm">
               <SuitIcon />
-              <p className="mt-2 font-display text-xs font-bold uppercase tracking-[0.16em] text-royal">
+              <p className="mt-1 font-display text-[9.5px] font-bold uppercase tracking-[0.14em] text-royal">
                 Ellos
               </p>
-              <p className="mt-1 font-serif text-sm leading-snug text-royal-deep">
+              <p className="mt-0.5 font-serif text-[11px] leading-tight text-royal-deep">
                 Camisa y pantalón de vestir o blazer
               </p>
             </div>
           </div>
 
-          <div className="mt-5 w-full rounded-2xl border-2 border-gold bg-gradient-to-r from-gold-pale via-parchment to-gold-pale px-4 py-3.5 shadow-sm">
-            <div className="flex items-center justify-center gap-1.5">
-              <Crown className="h-4 w-4 text-gold-dark" />
-              <span className="font-display text-[11px] font-bold uppercase tracking-[0.16em] text-gold-dark">
+          <div className="mt-3 w-full rounded-xl border-[1.5px] border-gold bg-gradient-to-r from-gold-pale via-parchment to-gold-pale px-2.5 py-2 shadow-sm">
+            <div className="flex items-center justify-center gap-1">
+              <Crown className="h-3.5 w-3.5 text-gold-dark" />
+              <span className="font-display text-[9.5px] font-bold uppercase tracking-[0.14em] text-gold-dark">
                 Color reservado: {XV_CONFIG.dressCode.reservedColor}
               </span>
             </div>
-            <p className="mt-1 font-serif text-xs italic text-royal-deep/90">
+            <p className="mt-0.5 font-serif text-[10.5px] italic leading-tight text-royal-deep/90">
               {XV_CONFIG.dressCode.note}
             </p>
           </div>
         </StoryCard>
 
-        {/* ================= LÁMINA 9: MESA DE REGALOS (LISTA CON ÍCONOS + QR YAPE) ================= */}
-        <StoryCard id="regalos">
-          <p className="font-display text-[10px] font-bold uppercase tracking-[0.24em] text-royal">
+        {/* ================= LÁMINA 10: MESA DE REGALOS (LISTA CON ÍCONOS + QR YAPE) ================= */}
+        <StoryCard id="regalos" tall>
+          <p className="font-display text-[9.5px] font-bold uppercase tracking-[0.22em] text-royal">
             Mesa de
           </p>
-          <h2 className="mt-0.5 font-display text-2xl font-bold uppercase tracking-[0.14em] text-gold-dark">
+          <h2 className="font-display text-[clamp(1.15rem,5vw,1.45rem)] font-bold uppercase tracking-[0.14em] text-gold-dark">
             Regalos
           </h2>
 
-          <ul className="mt-4 w-full max-w-[235px] space-y-2 text-left">
+          <ul className="mt-2.5 w-full max-w-[215px] space-y-1.5 text-left">
             {XV_CONFIG.gifts.items.map((item, idx) => {
               const Icon = GIFT_ICONS[idx % GIFT_ICONS.length]
               return (
                 <li
                   key={item}
-                  className="flex items-center gap-3 rounded-xl border border-gold/40 bg-white/75 px-3.5 py-2 shadow-sm"
+                  className="flex items-center gap-2.5 rounded-lg border border-gold/35 bg-white/70 px-2.5 py-1"
                 >
-                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-royal/10 text-royal">
-                    <Icon className="h-4 w-4" />
-                  </span>
-                  <span className="font-serif text-[15px] font-semibold text-royal-deep">
+                  <Icon className="h-3.5 w-3.5 shrink-0 text-royal" />
+                  <span className="font-serif text-[13px] font-semibold text-royal-deep">
                     {item}
                   </span>
                 </li>
@@ -729,15 +752,15 @@ export default function App() {
             })}
           </ul>
 
-          <p className="mt-4 max-w-[290px] font-serif text-sm italic text-royal-deep/90">
+          <p className="mt-2.5 font-serif text-[11.5px] italic leading-snug text-royal-deep/90">
             Tu presencia es mi mejor regalo. Si deseas hacer un detalle por Yape:
           </p>
 
-          <div className="mt-3.5 overflow-hidden rounded-2xl border-2 border-gold bg-white p-1.5 shadow-lg">
+          <div className="mt-2 overflow-hidden rounded-xl border-2 border-gold bg-white p-1 shadow-md">
             <img
               src={XV_CONFIG.gifts.yapeQr}
               alt={`QR Yape de ${XV_CONFIG.gifts.yapeHolder}`}
-              className="mx-auto h-52 w-auto rounded-xl object-contain"
+              className="mx-auto h-40 w-auto rounded-lg object-contain"
               loading="lazy"
             />
           </div>
@@ -745,94 +768,84 @@ export default function App() {
           <a
             href={XV_CONFIG.gifts.yapeQr}
             download="Yape-XV-Adriana-Milagros.jpg"
-            className="mt-4 inline-flex items-center gap-2 rounded-full bg-royal px-6 py-2.5 font-display text-[11px] font-semibold uppercase tracking-[0.16em] text-gold-pale shadow-md transition hover:bg-royal-deep"
+            className="mt-2.5 inline-flex items-center gap-1.5 rounded-full bg-royal px-5 py-2 font-display text-[9.5px] font-semibold uppercase tracking-[0.15em] text-gold-pale shadow transition hover:bg-royal-deep"
           >
-            <Download className="h-4 w-4 text-gold-light" />
-            Guardar QR de Yape
+            <Download className="h-3.5 w-3.5 text-gold-light" />
+            Guardar QR
           </a>
         </StoryCard>
 
-        {/* ================= LÁMINA 10: CONFIRMA TU ASISTENCIA ================= */}
-        <StoryCard id="asistencia">
-          <p className="font-display text-[10px] font-bold uppercase tracking-[0.24em] text-royal">
+        {/* ================= LÁMINA 11: CONFIRMA TU ASISTENCIA ================= */}
+        <StoryCard id="asistencia" tall>
+          <p className="font-display text-[9.5px] font-bold uppercase tracking-[0.22em] text-royal">
             Confirma tu
           </p>
-          <h2 className="mt-0.5 font-display text-2xl font-bold uppercase tracking-[0.14em] text-gold-dark">
+          <h2 className="font-display text-[clamp(1.15rem,5vw,1.45rem)] font-bold uppercase tracking-[0.14em] text-gold-dark">
             Asistencia
           </h2>
-          <p className="mt-2 max-w-[280px] font-serif text-sm italic text-royal-deep/85">
+          <p className="mt-1 font-serif text-[11.5px] italic leading-snug text-royal-deep/85">
             Sin ti este día no sería igual. Agradeceré tu confirmación por WhatsApp.
           </p>
 
-          <form onSubmit={handleRsvp} className="mt-5 w-full space-y-3 text-left">
-            <div>
-              <label className="mb-1 block font-display text-[10px] font-bold uppercase tracking-[0.16em] text-gold-dark">
-                Tu nombre
-              </label>
-              <input
-                type="text"
-                required
-                value={guestName}
-                onChange={(e) => setGuestName(e.target.value)}
-                placeholder="Nombre y apellido"
-                className="w-full rounded-xl border border-gold/65 bg-white px-3.5 py-2.5 font-serif text-base text-royal-deep outline-none focus:border-royal"
-              />
-            </div>
+          <form onSubmit={handleRsvp} className="mt-3 w-full space-y-2 text-left">
+            <input
+              type="text"
+              required
+              value={guestName}
+              onChange={(e) => setGuestName(e.target.value)}
+              placeholder="Tu nombre y apellido"
+              className="w-full rounded-xl border border-gold/65 bg-white/95 px-3 py-2 font-serif text-sm text-royal-deep outline-none focus:border-royal"
+            />
 
-            <div>
-              <label className="mb-1 block font-display text-[10px] font-bold uppercase tracking-[0.16em] text-gold-dark">
-                ¿Vas a venir?
-              </label>
-              <div className="grid grid-cols-2 gap-2">
-                <button
-                  type="button"
-                  onClick={() => setAttending('si')}
-                  className={`rounded-xl border py-2.5 font-sans text-[11px] font-bold uppercase tracking-[0.08em] transition ${
-                    attending === 'si'
-                      ? 'border-royal bg-royal text-gold-pale shadow-sm'
-                      : 'border-gold/55 bg-white text-royal-deep'
-                  }`}
-                >
-                  Sí, allí estaré
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setAttending('no')}
-                  className={`rounded-xl border py-2.5 font-sans text-[11px] font-bold uppercase tracking-[0.08em] transition ${
-                    attending === 'no'
-                      ? 'border-royal bg-royal text-gold-pale shadow-sm'
-                      : 'border-gold/55 bg-white text-royal-deep'
-                  }`}
-                >
-                  No podré ir
-                </button>
-              </div>
+            <div className="grid grid-cols-2 gap-1.5">
+              <button
+                type="button"
+                onClick={() => setAttending('si')}
+                className={`rounded-xl border py-2 font-sans text-[10px] font-bold uppercase tracking-[0.06em] transition ${
+                  attending === 'si'
+                    ? 'border-royal bg-royal text-gold-pale'
+                    : 'border-gold/55 bg-white/90 text-royal-deep'
+                }`}
+              >
+                Sí, allí estaré
+              </button>
+              <button
+                type="button"
+                onClick={() => setAttending('no')}
+                className={`rounded-xl border py-2 font-sans text-[10px] font-bold uppercase tracking-[0.06em] transition ${
+                  attending === 'no'
+                    ? 'border-royal bg-royal text-gold-pale'
+                    : 'border-gold/55 bg-white/90 text-royal-deep'
+                }`}
+              >
+                No podré ir
+              </button>
             </div>
 
             {attending === 'si' && (
-              <div className="flex items-center justify-between rounded-xl border border-gold/55 bg-white px-3.5 py-2">
-                <span className="font-display text-[10px] font-bold uppercase tracking-[0.12em] text-royal-deep">
+              <div className="flex items-center justify-between rounded-xl border border-gold/55 bg-white/90 px-3 py-1.5">
+                <span className="font-display text-[9.5px] font-bold uppercase tracking-[0.1em] text-royal-deep">
                   Invitados
                 </span>
-                <div className="flex items-center gap-3">
+                <div className="flex items-center gap-2.5">
                   <button
                     type="button"
                     onClick={() => setGuestCount((c) => Math.max(1, c - 1))}
-                    className="flex h-7 w-7 items-center justify-center rounded-full border border-gold/70 bg-gold-pale text-royal-deep"
+                    className="flex h-6 w-6 items-center justify-center rounded-full border border-gold/70 bg-gold-pale text-royal-deep"
                     aria-label="Restar invitado"
                   >
-                    <Minus className="h-3.5 w-3.5" />
+                    <Minus className="h-3 w-3" />
                   </button>
-                  <span className="w-5 text-center font-display text-base font-bold text-royal-deep">
+                  <span className="w-5 text-center font-display text-sm font-bold text-royal-deep">
                     {guestCount}
                   </span>
                   <button
                     type="button"
                     onClick={() => setGuestCount((c) => Math.min(10, c + 1))}
-                    className="flex h-7 w-7 items-center justify-center rounded-full border border-gold/70 bg-gold-pale text-royal-deep"
+                    className="flex h-6 w-6 items-center justify-center rounded-full border border-gold/70 bg-gold-pale text-royal-deep"
                     aria-label="Sumar invitado"
                   >
-                    <Plus className="h-3.5 w-3.5" />
+                    <Plus className="h-3 w-3" />
                   </button>
                 </div>
               </div>
@@ -843,55 +856,20 @@ export default function App() {
               value={guestNote}
               onChange={(e) => setGuestNote(e.target.value)}
               placeholder="Mensaje para Adriana (opcional)"
-              className="w-full rounded-xl border border-gold/60 bg-white px-3.5 py-2.5 font-serif text-base text-royal-deep outline-none focus:border-royal"
+              className="w-full rounded-xl border border-gold/60 bg-white/95 px-3 py-2 font-serif text-sm text-royal-deep outline-none focus:border-royal"
             />
 
             <button
               type="submit"
-              className="flex w-full items-center justify-center gap-2 rounded-full bg-royal py-3 font-display text-xs font-bold uppercase tracking-[0.2em] text-gold-pale shadow-md transition hover:bg-royal-deep active:scale-95"
+              className="flex w-full items-center justify-center gap-1.5 rounded-full bg-royal py-2.5 font-display text-[11px] font-bold uppercase tracking-[0.18em] text-gold-pale shadow-md transition hover:bg-royal-deep active:scale-95"
             >
-              <Check className="h-4 w-4 text-gold-light" />
+              <Check className="h-3.5 w-3.5 text-gold-light" />
               Confirmar
             </button>
           </form>
 
-          <p className="mt-4 font-script text-3xl text-gold-dark">¡Te espero!</p>
+          <p className="mt-2.5 font-script text-2xl text-gold-dark">¡Te espero!</p>
         </StoryCard>
-
-        {/* ================= CIERRE CINEMATOGRÁFICO: EL VALS COMPLETO ================= */}
-        <section
-          id="vals-final"
-          className="relative border-t border-gold/30 bg-gradient-to-b from-royal-deep via-[#0A1836] to-royal-deep px-5 py-12 text-center text-parchment"
-        >
-          <motion.div
-            variants={fadeUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
-          >
-            <Sparkles className="mx-auto h-5 w-5 text-gold-light" />
-            <p className="mt-2 font-display text-[10px] font-bold uppercase tracking-[0.26em] text-gold-light">
-              Un Cuento Hecho Realidad
-            </p>
-            <h2 className="mt-1 font-script text-4xl text-gold-pale">El Vals Encantado</h2>
-
-            <div className="mx-auto mt-5 overflow-hidden rounded-2xl border-2 border-gold/75 bg-[#060F24] p-1 shadow-[0_14px_40px_rgba(0,0,0,0.65)] ring-1 ring-gold-light/35">
-              <video
-                src={XV_CONFIG.media.danceFullVideo}
-                autoPlay
-                loop
-                muted
-                playsInline
-                preload="metadata"
-                className="w-full rounded-xl object-cover"
-              />
-            </div>
-
-            <p className="mx-auto mt-4 max-w-[300px] font-serif text-xs italic leading-relaxed text-gold-pale/85">
-              “La magia existe cuando compartimos los sueños con quienes más queremos.”
-            </p>
-          </motion.div>
-        </section>
 
         {/* ================= FOOTER REAL & CRÉDITO DISCRETO CYP ================= */}
         <footer className="border-t border-gold/25 bg-gradient-to-b from-royal-deep to-[#060F24] px-5 pb-20 pt-9 text-center text-parchment">

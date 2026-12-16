@@ -52,6 +52,7 @@ export const XV_CONFIG = {
     teaPage: '/assets/lamina-te.jpg',
     medallionPage: '/assets/marco-salon.jpg',
     danceSticker: '/assets/baile-bella-bestia.webp',
+    danceSilhouette: '/assets/silueta-baile.webp',
     danceFullVideo: '/assets/video-baile-final.mp4',
     musicSrc: '/assets/musica.m4a',
     musicTitle: 'La Bella y la Bestia (Instrumental)',
