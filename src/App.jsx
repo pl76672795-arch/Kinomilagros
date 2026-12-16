@@ -353,26 +353,33 @@ export default function App() {
               className="h-full w-full object-cover"
             />
 
-            {/* Clean airy typography floating safely inside the sunlit sky (NEVER touches curtains!) */}
+            {/* Monumental Royal Hero Typography floating cleanly in the sunlit sky */}
             <motion.div
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-              className="absolute inset-x-[21%] top-[32%] flex flex-col items-center text-center"
+              className="hero-sky-halo absolute inset-x-[11%] top-[28.5%] flex flex-col items-center px-2 py-3 text-center"
             >
-              <span className="sky-text-glow font-display text-[clamp(9.5px,2.7vw,12px)] font-bold uppercase tracking-[0.26em] text-royal-deep">
+              <div className="flex items-center justify-center gap-2">
+                <span className="h-[1px] w-6 bg-gold-dark/75" />
+                <Crown className="h-3.5 w-3.5 text-gold-dark drop-shadow-[0_1px_4px_rgba(255,250,236,0.95)]" />
+                <span className="h-[1px] w-6 bg-gold-dark/75" />
+              </div>
+
+              <span className="sky-text-glow mt-1 font-display text-[clamp(10.5px,3vw,13px)] font-bold uppercase tracking-[0.28em] text-gold-dark">
                 {XV_CONFIG.celebrant.eventTitle}
               </span>
 
-              <h1 className="sky-text-glow mt-1 font-script text-[clamp(1.9rem,8.4vw,2.65rem)] leading-[1.06] text-royal-deep">
-                {XV_CONFIG.celebrant.firstNames}
+              <h1 className="hero-name-royal mt-1 font-script text-[clamp(2.9rem,13.5vw,3.95rem)] leading-[0.92]">
+                <span className="block">Adriana</span>
+                <span className="block">Milagros</span>
               </h1>
 
-              <p className="sky-text-glow mt-0.5 font-serif text-[clamp(0.95rem,3.8vw,1.25rem)] font-bold italic leading-tight text-royal">
+              <p className="sky-text-glow mt-1.5 font-display text-[clamp(10.5px,3vw,13px)] font-bold uppercase tracking-[0.22em] text-royal">
                 {XV_CONFIG.celebrant.lastNames}
               </p>
 
-              <p className="sky-text-glow mt-2 whitespace-nowrap border-y border-gold-dark/55 px-2 py-0.5 font-display text-[clamp(7.5px,2.15vw,9.5px)] font-bold uppercase tracking-[0.09em] text-royal-deep">
+              <p className="mt-2.5 inline-flex items-center whitespace-nowrap rounded-full border border-gold/85 bg-parchment/85 px-3.5 py-1 font-display text-[clamp(8px,2.2vw,10px)] font-bold uppercase tracking-[0.11em] text-royal-deep shadow-[0_4px_14px_rgba(8,19,43,0.18)] backdrop-blur-[2px]">
                 {XV_CONFIG.date.dayLabel} · {XV_CONFIG.date.year} · {XV_CONFIG.date.time}
               </p>
             </motion.div>

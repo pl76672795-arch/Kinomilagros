@@ -74,3 +74,23 @@
   animation: spinSlow 8s linear infinite;
   animation-play-state: paused;
 }
+
+/* Monumental royal hero name: deep sculpted sapphire with champagne-gold halo */
+.hero-name-royal {
+  color: #071738;
+  -webkit-text-stroke: 0.45px rgba(7, 23, 56, 0.85);
+  text-shadow:
+    0 2px 0 rgba(255, 246, 218, 0.95),
+    0 4px 12px rgba(156, 113, 28, 0.42),
+    0 0 24px rgba(255, 250, 236, 0.98),
+    0 0 10px rgba(255, 255, 255, 0.92);
+}
+
+.hero-sky-halo {
+  background: radial-gradient(
+    ellipse 72% 62% at 50% 50%,
+    rgba(255, 251, 238, 0.72) 0%,
+    rgba(255, 248, 228, 0.36) 54%,
+    rgba(255, 248, 228, 0) 84%
+  );
+}
