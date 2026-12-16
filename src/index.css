@@ -32,6 +32,34 @@
   100% { background-position: 220% center; }
 }
 
+/* Crisp airy sky text glow (no boxy pill on hero!) */
+.sky-text-glow {
+  text-shadow:
+    0 0 18px rgba(255, 251, 240, 0.98),
+    0 1px 6px rgba(255, 248, 232, 0.92),
+    0 0 2px rgba(255, 255, 255, 0.95);
+}
+
+/* Luxury warm ivory parchment card (matches Beauty & Beast storybook cartouche) */
+.baroque-cartouche {
+  background: radial-gradient(circle at 50% 0%, #FFFDF8 0%, #FCF6E6 55%, #F4E6C4 100%);
+  box-shadow:
+    0 22px 50px rgba(4, 10, 26, 0.62),
+    inset 0 0 0 1px rgba(255, 252, 242, 0.9),
+    inset 0 0 32px rgba(200, 155, 60, 0.14);
+}
+
+/* Continuous candlelit royal ballroom backdrop for inner cards */
+.ballroom-stage {
+  background-color: #0B1A3A;
+  background-image:
+    radial-gradient(circle at 12% 14%, rgba(240, 200, 105, 0.18) 0%, transparent 32%),
+    radial-gradient(circle at 88% 34%, rgba(215, 165, 65, 0.16) 0%, transparent 30%),
+    radial-gradient(circle at 16% 62%, rgba(240, 200, 105, 0.16) 0%, transparent 32%),
+    radial-gradient(circle at 86% 84%, rgba(215, 165, 65, 0.18) 0%, transparent 34%),
+    linear-gradient(90deg, rgba(8, 20, 48, 0.94) 0%, rgba(16, 36, 78, 0.72) 15%, rgba(19, 41, 86, 0.58) 50%, rgba(16, 36, 78, 0.72) 85%, rgba(8, 20, 48, 0.94) 100%);
+}
+
 /* Spinning royal mini-vinyl */
 @keyframes spinSlow {
   from { transform: rotate(0deg); }
@@ -45,14 +73,4 @@
 .animate-spin-royal-paused {
   animation: spinSlow 8s linear infinite;
   animation-play-state: paused;
-}
-
-/* Storybook medallion soft glow */
-.medallion-halo {
-  background: radial-gradient(
-    ellipse at center,
-    rgba(252, 248, 238, 0.96) 0%,
-    rgba(252, 248, 238, 0.88) 62%,
-    rgba(252, 248, 238, 0) 100%
-  );
 }
