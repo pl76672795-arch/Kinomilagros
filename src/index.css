@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0B1A3A;
+    color: #0B1A3A;
+  }
+
+  body {
+    font-family: 'Montserrat', system-ui, sans-serif;
+    background-color: #0B1A3A;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Royal gold shimmer text */
+.gold-royal-text {
+  background: linear-gradient(115deg, #9C711C 0%, #D9AC4B 40%, #F7E19C 55%, #B88625 80%, #8C671E 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: royalShimmer 6.5s linear infinite;
+}
+
+@keyframes royalShimmer {
+  0% { background-position: 0% center; }
+  100% { background-position: 220% center; }
+}
+
+/* Spinning royal mini-vinyl */
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-royal {
+  animation: spinSlow 8s linear infinite;
+}
+
+.animate-spin-royal-paused {
+  animation: spinSlow 8s linear infinite;
+  animation-play-state: paused;
+}
+
+/* Storybook medallion soft glow */
+.medallion-halo {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(252, 248, 238, 0.96) 0%,
+    rgba(252, 248, 238, 0.88) 62%,
+    rgba(252, 248, 238, 0) 100%
+  );
+}
