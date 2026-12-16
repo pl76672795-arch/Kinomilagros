@@ -57,6 +57,7 @@ export const XV_CONFIG = {
     calendarImg: '/assets/calendario-enero-2027.jpg',
     calendarVideo: '/assets/calendario-enero-2027.mp4',
     danceSticker: '/assets/baile-bella-bestia.webp',
+    danceBalconyVideo: '/assets/baile-balcon.mp4',
     danceSilhouette: '/assets/silueta-baile.webp',
     danceFullVideo: '/assets/video-baile-final.mp4',
     musicSrc: '/assets/musica.m4a',

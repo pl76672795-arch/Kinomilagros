@@ -372,27 +372,33 @@ export default function App() {
                 {XV_CONFIG.celebrant.lastNames}
               </p>
 
-              <p className="sky-text-glow mt-2 border-y border-gold-dark/55 px-2.5 py-0.5 font-display text-[clamp(8.5px,2.3vw,10.5px)] font-bold uppercase tracking-[0.12em] text-royal-deep">
+              <p className="sky-text-glow mt-2 whitespace-nowrap border-y border-gold-dark/55 px-2 py-0.5 font-display text-[clamp(7.5px,2.15vw,9.5px)] font-bold uppercase tracking-[0.09em] text-royal-deep">
                 {XV_CONFIG.date.dayLabel} · {XV_CONFIG.date.year} · {XV_CONFIG.date.time}
               </p>
             </motion.div>
 
-            {/* Background-free Animated Belle & Beast Dancing directly on the sunlit royal balcony */}
-            <div className="pointer-events-none absolute inset-x-0 bottom-[4.5%] flex justify-center">
+            {/* Full 360° 30fps Belle & Beast Waltz melting smoothly onto the sunlit royal balcony */}
+            <div className="pointer-events-none absolute inset-x-0 bottom-[2%] flex justify-center">
               <motion.div
-                initial={{ opacity: 0, scale: 0.92 }}
+                initial={{ opacity: 0, scale: 0.94 }}
                 animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: 0.25, duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
-                className="relative flex justify-center"
+                transition={{ delay: 0.2, duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
+                className="relative h-56 w-56 sm:h-64 sm:w-64"
+                style={{
+                  WebkitMaskImage:
+                    'radial-gradient(ellipse 48% 48% at 50% 50%, #000 46%, rgba(0,0,0,0.58) 68%, transparent 94%)',
+                  maskImage:
+                    'radial-gradient(ellipse 48% 48% at 50% 50%, #000 46%, rgba(0,0,0,0.58) 68%, transparent 94%)',
+                }}
               >
-                <div
-                  aria-hidden="true"
-                  className="absolute bottom-[2%] h-5 w-44 rounded-full bg-royal-deep/30 blur-md"
-                />
-                <img
-                  src={XV_CONFIG.media.danceSticker}
-                  alt="La Bella y la Bestia bailando en el balcón"
-                  className="relative h-48 w-auto object-contain drop-shadow-[0_10px_14px_rgba(8,19,43,0.32)] sm:h-56"
+                <video
+                  src={XV_CONFIG.media.danceBalconyVideo}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  preload="auto"
+                  className="h-full w-full object-cover"
                 />
               </motion.div>
             </div>
@@ -493,12 +499,7 @@ export default function App() {
           id="vals-final"
           className="relative border-y border-gold/35 bg-gradient-to-b from-royal-deep via-[#0A1836] to-royal-deep px-5 py-9 text-center text-parchment"
         >
-          <motion.div
-            variants={fadeUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
-          >
+          <div>
             <Sparkles className="mx-auto h-5 w-5 text-gold-light" />
             <p className="mt-1.5 font-display text-[10px] font-bold uppercase tracking-[0.26em] text-gold-light">
               Un Cuento Hecho Realidad
@@ -520,7 +521,7 @@ export default function App() {
             <p className="mx-auto mt-3.5 max-w-[300px] font-serif text-xs italic leading-relaxed text-gold-pale/85">
               “La magia existe cuando compartimos los sueños con quienes más queremos.”
             </p>
-          </motion.div>
+          </div>
         </section>
 
         {/* ================= LÁMINA 5: CASTILLO — ÉRASE UNA VEZ UNA PRINCESA ================= */}
